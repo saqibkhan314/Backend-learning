@@ -1,0 +1,4 @@
+node js achitecture image 1 ====>>> it tells that when a request comes from client / frontend it first goes to trhe event queue here in which FIFO data structure is followed..................then from the queue events rae taken by event loop and it checks whether the event is blocking or non - blocking operation .................if the event is non - blocking then event loop solves and give the response and if the event is blocking then futher it goes for process.
+
+
+node js achitecture image 1 ====>>>  when the event is blocking then further event goes to the thread pool and node checks if the any thread is empty means it doesn't have any work then that blocking operation is handled by that thread ............every system has limited number of threads
